@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "oneslotchallenge",
+  "version": "${version}",
+  "name": "One Slot Challenge",
+  "description": "Only the first hotbar slot of your inventory can be used.",
+  "authors": ["One Slot Challenge"],
+  "license": "MIT",
+  "icon": "assets/oneslotchallenge/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.oneslot.oneslotchallenge.OneSlotChallenge"],
+    "client": ["dev.oneslot.oneslotchallenge.client.OneSlotChallengeClient"]
+  },
+  "mixins": [
+    "oneslotchallenge.mixins.json",
+    { "config": "oneslotchallenge.client.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
